@@ -12,39 +12,39 @@
 
 ### 指南
 
-- [动画表达式](guides/animation-expressions.md)
-- [基岩版建模与动画](guides/bedrock-modeling.md)
-- [Blockbench 概览与技巧](guides/blockbench-overview-tips.md)
-- [渲染中的自发光纹理](guides/emissive-textures-renders.md)
-- [3D 导出](guides/export-formats.md)
-- [MC 基岩版中的粒子与音效](guides/minecraft-particles-sounds.md)
-- [Minecraft 风格指南](guides/minecraft-style-guide.md)
-- [渲染模型](guides/model-rendering.md)
+- [动画表达式](使用指南/动画表达式.md)
+- [基岩版建模与动画](使用指南/基岩版建模与动画.md)
+- [Blockbench 概览与技巧](使用指南/Blockbench概览与技巧.md)
+- [渲染中的自发光纹理](使用指南/渲染中的自发光纹理.md)
+- [3D 导出](使用指南/3D导出.md)
+- [MC 基岩版中的粒子与音效](使用指南/Minecraft基岩版粒子与音效.md)
+- [Minecraft 风格指南](使用指南/Minecraft风格指南.md)
+- [渲染模型](使用指南/渲染模型.md)
 
 ### Blockbench
 
-- [常见问题](blockbench/faq.md)
-- [格式](blockbench/formats.md)
-- [历史版本](blockbench/legacy-versions.md)
-- [本地化](blockbench/localization.md)
-- [Logo 与品牌素材](blockbench/logos.md)
-- [自定义主题](blockbench/themes.md)
+- [常见问题](软件介绍/常见问题.md)
+- [格式](软件介绍/格式功能.md)
+- [历史版本](软件介绍/历史版本.md)
+- [本地化](软件介绍/本地化.md)
+- [Logo 与品牌素材](软件介绍/Logo与品牌素材.md)
+- [自定义主题](软件介绍/自定义主题.md)
 
 ### 作品展示
 
-- [独立游戏](creations/indie-games.md)
+- [独立游戏](作品展示/独立游戏.md)
 
 ### 技术文档
 
-- [.bbmodel 文件格式](docs/bbmodel.md)
-- [Blockbench](docs/blockbench.md)
-- [将插件升级到 5.0](docs/plugin-upgrade-to-5.0.md)
-- [创建插件](docs/plugin.md)
-- [Properties（属性）](docs/property.md)
-- [Interface（界面）](docs/ui.md)
-- [Undo（撤销）](docs/undo.md)
-- [Web 应用 URL 参数](docs/url-parameters.md)
-- [Utils（工具函数）](docs/utility.md)
+- [.bbmodel 文件格式](开发文档/BBModel文件格式.md)
+- [Blockbench](开发文档/Blockbench接口.md)
+- [将插件升级到 5.0](开发文档/插件升级到5.0.md)
+- [创建插件](开发文档/创建插件.md)
+- [Properties（属性）](开发文档/属性.md)
+- [Interface（界面）](开发文档/界面.md)
+- [Undo（撤销）](开发文档/撤销.md)
+- [Web 应用 URL 参数](开发文档/Web应用URL参数.md)
+- [Utils（工具函数）](开发文档/工具函数.md)
 
 ## 推荐阅读顺序
 

@@ -3,7 +3,7 @@
 > 非官方简体中文翻译｜[原文](https://blockbench.net/wiki/guides/minecraft-style-guide/) · [返回目录](../README.md)
 > 原文作者：[MasterianoX](https://github.com/MasterianoX)
 
-这套指南涵盖了 Minecraft 美术风格（art style）的特性。它旨在帮助你创作能完美融入原版（vanilla）游戏的模型与纹理，并统一社区术语，以便给出更高效、更具建设性的反馈。请记住，并非所有提到的原则都普遍适用于非原版美术风格或与 Minecraft 无关的美术作品。如果你打算创作 Minecraft 美术作品，但对它的技术层面还不太熟悉，强烈建议先阅读 [Blockbench Overview & Tips](blockbench-overview-tips.md)。它包含了如何正确使用 Blockbench 并充分发挥其功能的材料。
+这套指南涵盖了 Minecraft 美术风格（art style）的特性。它旨在帮助你创作能完美融入原版（vanilla）游戏的模型与纹理，并统一社区术语，以便给出更高效、更具建设性的反馈。请记住，并非所有提到的原则都普遍适用于非原版美术风格或与 Minecraft 无关的美术作品。如果你打算创作 Minecraft 美术作品，但对它的技术层面还不太熟悉，强烈建议先阅读 [Blockbench Overview & Tips](Blockbench概览与技巧.md)。它包含了如何正确使用 Blockbench 并充分发挥其功能的材料。
 
 <a name="modeling"></a>
 
