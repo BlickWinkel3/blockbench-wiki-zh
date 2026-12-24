@@ -2,7 +2,9 @@
 
 面向中文用户整理的 Blockbench Wiki 简体中文阅读版。无需安装软件、启动网站或下载文件，直接点击目录即可在 GitHub 阅读。
 
-[官方 Wiki](https://blockbench.net/wiki/) · [Blockbench 官网](https://blockbench.net/) · [软件源码](https://github.com/JannisX11/blockbench)
+本仓库仅公开供阅读的 Markdown 文档及配图，不包含原网站源码、构建脚本、抓取程序或本地工程文件。
+
+[官方 Wiki](https://blockbench.net/wiki/) · [Blockbench 官网](https://blockbench.net/)
 
 > 非官方个人翻译。内容可能随软件版本更新而滞后，遇到歧义请以原文为准。每篇均附原文链接，尽可能保留原文作者、配图和代码示例。
 
